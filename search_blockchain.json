@@ -1,0 +1,16 @@
+[
+    {
+        "index": 0,
+        "timestamp": 1778508738.745504,
+        "search_query": "Genesis Block",
+        "previous_hash": "0",
+        "hash": "a895f1408f26b4dc0183b6ce4e423d35fd5de3eb13a07df3760c2ef246474011"
+    },
+    {
+        "index": 1,
+        "timestamp": 1778509108.2839506,
+        "search_query": "WHAT",
+        "previous_hash": "a895f1408f26b4dc0183b6ce4e423d35fd5de3eb13a07df3760c2ef246474011",
+        "hash": "78b7dc106d40d6acb8180e35de329ab756de3ea46511cfd7f3a226c867ae4261"
+    }
+]
