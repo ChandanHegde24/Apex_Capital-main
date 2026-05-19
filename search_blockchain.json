@@ -33,5 +33,47 @@
         "search_query": "NVDA",
         "previous_hash": "a0f3451789d37480a5532b5438343b2394145765f9bfb9cc35ffa5f289337f3c",
         "hash": "721ba13b18790b6500660323f53afd4a92e37c5cbbf21953233067e678fed287"
+    },
+    {
+        "index": 5,
+        "timestamp": 1779163280.0139115,
+        "search_query": "SBIN",
+        "previous_hash": "721ba13b18790b6500660323f53afd4a92e37c5cbbf21953233067e678fed287",
+        "hash": "56a69e9b090a4d8f86849b0a9271a521c7b16f7b5f68caf39e2f0f96e7ab74a2"
+    },
+    {
+        "index": 6,
+        "timestamp": 1779163319.2590914,
+        "search_query": "APPLE",
+        "previous_hash": "56a69e9b090a4d8f86849b0a9271a521c7b16f7b5f68caf39e2f0f96e7ab74a2",
+        "hash": "fc3b3e5e5e25fc7134d66d16dc84ceb572a1e066bb5782e641fa47d2b9fd8aa5"
+    },
+    {
+        "index": 7,
+        "timestamp": 1779163339.8590586,
+        "search_query": "NVDA",
+        "previous_hash": "fc3b3e5e5e25fc7134d66d16dc84ceb572a1e066bb5782e641fa47d2b9fd8aa5",
+        "hash": "9e4e6462c96d190867ccb3edde49efb0e441d6d4defee359ac3b5ba775872d0b"
+    },
+    {
+        "index": 8,
+        "timestamp": 1779163921.144304,
+        "search_query": "NVDA",
+        "previous_hash": "9e4e6462c96d190867ccb3edde49efb0e441d6d4defee359ac3b5ba775872d0b",
+        "hash": "1b98fc4f751f80a1a23301d3540a5dd03002a1b977992a90833b44c12c862a96"
+    },
+    {
+        "index": 9,
+        "timestamp": 1779164181.6128817,
+        "search_query": "NVDA",
+        "previous_hash": "1b98fc4f751f80a1a23301d3540a5dd03002a1b977992a90833b44c12c862a96",
+        "hash": "9c3ef26532ffcbaf92101e88573faffe59c93430571c4ddd57ec38bfda6401f3"
+    },
+    {
+        "index": 10,
+        "timestamp": 1779164398.2375946,
+        "search_query": "NVDA",
+        "previous_hash": "9c3ef26532ffcbaf92101e88573faffe59c93430571c4ddd57ec38bfda6401f3",
+        "hash": "692fe33cf8142476c2550d869cf6e8623fcf27a7075ba4e4a3d80cfbaa0a9b86"
     }
 ]

@@ -6,7 +6,7 @@ from components.sidebar import render_sidebar
 from components.dashboard import render_dashboard
 from components.news_panel import render_news_panel
 from components.sip import render_sip_calculator
-from components.metrics import render_trend_metrics
+from components.metrics import render_trend_metrics, render_financial_and_shareholding
 from components.blockchain import render_blockchain_panel
 from models.forecasting import run_model_suite
 from utils.data import get_ticker_data, get_ticker_info
@@ -219,6 +219,7 @@ if nav == "Assets":
             render_blockchain_panel(data, ticker)
 
     with tab_dash:
+        render_financial_and_shareholding(info, ticker)
         if st.button("Open Dashboard Analysis"):
             render_dashboard(data, info, ticker)
 
