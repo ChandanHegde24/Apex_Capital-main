@@ -12,5 +12,26 @@
         "search_query": "WHAT",
         "previous_hash": "a895f1408f26b4dc0183b6ce4e423d35fd5de3eb13a07df3760c2ef246474011",
         "hash": "78b7dc106d40d6acb8180e35de329ab756de3ea46511cfd7f3a226c867ae4261"
+    },
+    {
+        "index": 2,
+        "timestamp": 1779155678.7869918,
+        "search_query": "INFY",
+        "previous_hash": "78b7dc106d40d6acb8180e35de329ab756de3ea46511cfd7f3a226c867ae4261",
+        "hash": "657a80d653cc6862baa487d756f132591e27f10d3531de917eb4fbd4bfff98be"
+    },
+    {
+        "index": 3,
+        "timestamp": 1779155753.242173,
+        "search_query": "INFY",
+        "previous_hash": "657a80d653cc6862baa487d756f132591e27f10d3531de917eb4fbd4bfff98be",
+        "hash": "a0f3451789d37480a5532b5438343b2394145765f9bfb9cc35ffa5f289337f3c"
+    },
+    {
+        "index": 4,
+        "timestamp": 1779156397.9077954,
+        "search_query": "NVDA",
+        "previous_hash": "a0f3451789d37480a5532b5438343b2394145765f9bfb9cc35ffa5f289337f3c",
+        "hash": "721ba13b18790b6500660323f53afd4a92e37c5cbbf21953233067e678fed287"
     }
 ]

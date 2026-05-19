@@ -194,8 +194,10 @@ if nav == "Assets":
 
             if model_results["predictions"]:
                 st.subheader("Predicted Prices")
-                pred_df = pd.DataFrame(model_results["predictions"])
-                st.dataframe(pred_df, use_container_width=True)
+                pred_dict = {item["model"]: item["forecast"] for item in model_results["predictions"]}
+                pred_df = pd.DataFrame(pred_dict)
+                pred_df.index = [f"Day {i+1}" for i in range(len(pred_df))]
+                st.dataframe(pred_df.style.format("{:.2f}"), use_container_width=True)
 
             if model_results["metrics"]:
                 st.subheader("Model Performance")
